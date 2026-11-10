@@ -70,3 +70,4 @@
 | 68 | [Largest from Digits](./GeeksForGeeks/Easy/Largest%20from%20Digits) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/form-largest-number-from-digits5430/1) | Easy | 11 Oct 2026 | 12:12 am |
 | 69 | [Remove All Adjacent Duplicates In String](./LeetCode/Easy/Remove%20All%20Adjacent%20Duplicates%20In%20String) | [LeetCode](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | Easy | 11 Oct 2026 | 09:30 pm |
 | 70 | [Baseball Game](./LeetCode/Easy/Baseball%20Game) | [LeetCode](https://leetcode.com/problems/baseball-game/) | Easy | 11 Oct 2026 | 09:56 pm |
+| 71 | [Palindrome Number](./LeetCode/Easy/Palindrome%20Number) | [LeetCode](https://leetcode.com/problems/palindrome-number/) | Easy | 10 Nov 2026 | 08:23 pm |
