@@ -1,11 +1,11 @@
 {
-  "totalSolved": 72,
+  "totalSolved": 73,
   "currentStreak": 1,
   "maxStreak": 5,
-  "lastSyncDate": "2026-11-10",
+  "lastSyncDate": "2026-12-05",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 35,
+    "easy": 36,
     "medium": 27,
     "hard": 5,
     "basic": 5
@@ -82,7 +82,8 @@
     "GeeksForGeeks_Largest_from_Digits": true,
     "LeetCode_Remove_All_Adjacent_Duplicates_In_String": true,
     "LeetCode_Baseball_Game": true,
-    "LeetCode_Palindrome_Number": true
+    "LeetCode_Palindrome_Number": true,
+    "LeetCode_Roman_to_Integer": true
   },
   "activityHistory": {
     "2026-08-31": 9,
@@ -104,9 +105,10 @@
     "2026-10-09": 5,
     "2026-10-10": 5,
     "2026-10-11": 3,
-    "2026-11-10": 1
+    "2026-11-10": 1,
+    "2026-12-05": 1
   },
   "todayProblems": [
-    "Palindrome Number"
+    "Roman to Integer"
   ]
 }
