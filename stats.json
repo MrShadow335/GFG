@@ -1,12 +1,12 @@
 {
-  "totalSolved": 76,
+  "totalSolved": 77,
   "currentStreak": 1,
   "maxStreak": 5,
   "lastSyncDate": "2026-12-15",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 38,
-    "medium": 28,
+    "medium": 29,
     "hard": 5,
     "basic": 5
   },
@@ -86,7 +86,8 @@
     "LeetCode_Roman_to_Integer": true,
     "LeetCode_Integer_to_Roman": true,
     "GeeksForGeeks_Bubble_Sort": true,
-    "LeetCode_Remove_Duplicates_from_Sorted_Array": true
+    "LeetCode_Remove_Duplicates_from_Sorted_Array": true,
+    "LeetCode_Reverse_Integer": true
   },
   "activityHistory": {
     "2026-08-31": 9,
@@ -112,9 +113,10 @@
     "2026-12-05": 1,
     "2026-12-08": 1,
     "2026-12-13": 1,
-    "2026-12-15": 1
+    "2026-12-15": 2
   },
   "todayProblems": [
-    "Remove Duplicates from Sorted Array"
+    "Remove Duplicates from Sorted Array",
+    "Reverse Integer"
   ]
 }
